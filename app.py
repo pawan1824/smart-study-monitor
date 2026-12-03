@@ -7,7 +7,7 @@ import os
 
 # Models load karein
 yolo_model = YOLO("yolov8n.pt")
-mp_face_mesh = mp.solutions.face_mesh
+from mediapipe.python.solutions import face_mesh as mp_face_mesh
 face_mesh = mp_face_mesh.FaceMesh(refine_landmarks=True, max_num_faces=1)
 
 # Audio files ke paths (aapke audio/ folder se)
