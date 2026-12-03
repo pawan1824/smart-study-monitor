@@ -7,7 +7,7 @@ import os
 
 # Models load karein
 yolo_model = YOLO("yolov8n.pt")
-from mediapipe.python.solutions import face_mesh as mp_face_mesh
+from mediapipe.solutions import face_mesh as mp_face_mesh
 face_mesh = mp_face_mesh.FaceMesh(refine_landmarks=True, max_num_faces=1)
 
 # Audio files ke paths (aapke audio/ folder se)
@@ -67,11 +67,11 @@ def monitor_frame(frame):
 
 with gr.Blocks(title="Smart Study Monitor") as demo:
     gr.Markdown("# Smart Study Monitor\nApna webcam allow karein aur padhai shuru karein!")
-    
+
     with gr.Row():
         cam_input = gr.Image(sources=["webcam"], streaming=True, label="Aapka Camera")
         cam_output = gr.Image(label="Live Monitoring")
-    
+
     status_box = gr.Textbox(label="Current Status", interactive=False)
     audio_player = gr.Audio(label="Alert Sound", autoplay=True, visible=True)
 
