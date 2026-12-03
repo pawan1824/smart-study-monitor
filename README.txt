@@ -23,3 +23,13 @@ TUNING (monitor.py ke upar SETTINGS)
  NO_FACE_SECONDS, PHONE_SECONDS, REPEAT_SECONDS bhi badal sakte ho
 
 NOTE: pehli baar chalane par yolov8n.pt model khud download hoga.
+## Developer
+
+**Pawan Kumar**  
+B.Tech CSE Student | Galgotias University
+
+- LinkedIn: https://www.linkedin.com/in/pawan-kumar-a09062437/
+- GitHub: https://github.com/pawan1824
+
+Built with Python, OpenCV, MediaPipe and YOLO.
+
