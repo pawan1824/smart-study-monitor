@@ -1,5 +1,5 @@
 gradio>=4.44.0
 opencv-python-headless
-mediapipe==0.10.9
+mediapipe>=0.10.30
 ultralytics
 numpy
